@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.RealmReels" parent="android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#0C0724</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#FFCC66</item>
+    </style>
+</resources>
